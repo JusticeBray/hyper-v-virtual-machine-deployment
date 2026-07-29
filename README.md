@@ -1,107 +1,141 @@
 # Hyper-V Virtual Machine Deployment
 
-## Overview
+**Platform:** Windows 11
 
-This project demonstrates creating and configuring a virtual machine using Microsoft Hyper-V. The virtual machine was built from scratch using the Hyper-V Manager wizard, configured with Generation 2 firmware, dynamic memory, virtual storage, and prepared for Windows installation using an ISO image.
+**Technology:** Microsoft Hyper-V
 
----
-
-## Technologies Used
-
-- Hyper-V
-- Windows 10
-- Windows 11 Host
-- Virtual Hard Disks (VHDX)
-- ISO Installation Media
+**Focus:** Virtualization & Windows System Administration
 
 ---
 
-## Skills Demonstrated
+# Overview
+
+This project demonstrates the deployment and configuration of a Generation 2 virtual machine using Microsoft Hyper-V. The virtual machine was created from scratch, configured with virtual hardware, attached to Windows installation media, and prepared for operating system installation.
+
+---
+
+# Technologies Used
+
+- Microsoft Hyper-V
+- Windows 11
+- Windows Installation ISO
+- Generation 2 Virtual Machines
+- VHDX Virtual Hard Disks
+- Dynamic Memory
+
+---
+
+# Skills Demonstrated
 
 - Hyper-V administration
 - Virtual machine deployment
 - Virtual hardware configuration
+- Dynamic memory configuration
 - Virtual storage management
-- Virtual memory allocation
-- Operating system installation
 - ISO mounting
-- System virtualization
+- Windows installation
+- System virtualization fundamentals
 
 ---
 
 # Project Walkthrough
 
-## Creating the Virtual Machine
+## Step 1 - Launch Hyper-V Manager
 
-A new Generation 2 virtual machine was created using the Hyper-V Manager wizard.
+Opened Hyper-V Manager and prepared the host system for virtual machine deployment.
 
-![Creating VM](screenshots/create-vm.png)
-
----
-
-## Naming and Configuration
-
-The virtual machine was given a descriptive name and configured using the default storage location.
-
-![VM Name](screenshots/vm-name.png)
+<p align="center">
+  <img src="screenshots/hyper-v-manager.png" width="850">
+</p>
 
 ---
 
-## Generation Selection
+## Step 2 - Create the Virtual Machine
 
-Generation 2 firmware was selected to support modern UEFI-based operating systems.
+Started the New Virtual Machine Wizard to begin configuring a Generation 2 virtual machine.
 
-![Generation 2](screenshots/generation2.png)
-
----
-
-## Memory Configuration
-
-Startup memory was configured and Dynamic Memory was enabled for efficient resource allocation.
-
-![Memory](screenshots/memory.png)
+<p align="center">
+  <img src="screenshots/create-vm-wizard.png" width="850">
+</p>
 
 ---
 
-## Virtual Hard Disk
+## Step 3 - Configure the Virtual Machine
 
-A dynamically expanding VHDX virtual disk was created for the virtual machine.
+Assigned the virtual machine name and configured its storage location.
 
-![VHDX](screenshots/vhdx.png)
-
----
-
-## ISO Installation
-
-The Windows installation ISO was attached through the DVD drive in Hyper-V Settings.
-
-![ISO](screenshots/iso.png)
+<p align="center">
+  <img src="screenshots/vm-name-location.png" width="850">
+</p>
 
 ---
 
-## Windows Installation
+## Step 4 - Select Generation
 
-The virtual machine successfully booted from the installation media and Windows Setup launched.
+Selected Generation 2 to enable UEFI firmware and support modern operating systems.
 
-![Windows Setup](screenshots/windows-install.png)
-
----
-
-## Skills Learned
-
-This project provided hands-on experience with:
-
-- Hyper-V Manager
-- Virtual machine creation
-- UEFI virtual machines
-- Dynamic memory
-- VHDX disks
-- ISO mounting
-- Windows installation
-- Hyper-V configuration
+<p align="center">
+  <img src="screenshots/generation-2-selection.png" width="850">
+</p>
 
 ---
 
-## Project Outcome
+## Step 5 - Configure Memory
 
-The virtual machine was successfully deployed, configured, booted from installation media, and prepared for operating system installation.
+Allocated startup memory and enabled Dynamic Memory for efficient resource management.
+
+<p align="center">
+  <img src="screenshots/memory-configuration.png" width="850">
+</p>
+
+---
+
+## Step 6 - Create the Virtual Hard Disk
+
+Created a dynamically expanding VHDX virtual hard disk for the virtual machine.
+
+<p align="center">
+  <img src="screenshots/virtual-hard-disk.png" width="850">
+</p>
+
+---
+
+## Step 7 - Mount the Windows Installation Media
+
+Attached the Windows installation ISO to the virtual DVD drive.
+
+<p align="center">
+  <img src="screenshots/iso-mounted.png" width="850">
+</p>
+
+---
+
+## Step 8 - Install Windows
+
+Started the virtual machine and successfully booted into the Windows installation environment.
+
+<p align="center">
+  <img src="screenshots/windows-setup.png" width="850">
+</p>
+
+---
+
+## Step 9 - Shut Down the Virtual Machine
+
+Completed the deployment process and safely shut down the virtual machine.
+
+<p align="center">
+  <img src="screenshots/vm-shutdown.png" width="850">
+</p>
+
+---
+
+# Project Outcome
+
+This project demonstrates the complete process of deploying a Generation 2 virtual machine using Microsoft Hyper-V. It includes configuring virtual hardware, allocating system resources, creating virtual storage, mounting installation media, and successfully preparing a virtual machine for Windows deployment.
+
+---
+
+# Conclusion
+
+Completing this project strengthened my understanding of Microsoft Hyper-V, virtualization concepts, virtual hardware configuration, and Windows deployment. It provided practical experience creating and managing virtual machines while reinforcing core system administration skills used in enterprise environments.
